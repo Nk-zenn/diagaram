@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="5R8-yZKNFgqTIi_FLQ9W">
-    <mxGraphModel dx="8227" dy="316" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="10152" dy="1369" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -14578,24 +14578,6 @@
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="3607.62" y="12630" as="sourcePoint" />
             <mxPoint x="3781" y="12630" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-881" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=16;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="3920" y="12540" as="sourcePoint" />
-            <mxPoint x="4093.38" y="12540" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-882" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=16;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="3970" y="12550" as="sourcePoint" />
-            <mxPoint x="4143.38" y="12550" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-883" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=16;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="4020" y="12570" as="sourcePoint" />
-            <mxPoint x="4193.38" y="12570" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="3DT9HVS30CMejXb1u6Nk-884" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="17. Simpan Hasil Penilaian" vertex="1">
