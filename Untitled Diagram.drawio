@@ -13339,7 +13339,7 @@
             <mxPoint x="835" y="11990" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-593" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="10. Simpan Data Notifikasi" vertex="1">
+        <mxCell id="3DT9HVS30CMejXb1u6Nk-593" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="10. Menyimpan Data Notifikasi" vertex="1">
           <mxGeometry height="30" width="160" x="609" y="12110" as="geometry" />
         </mxCell>
         <mxCell id="3DT9HVS30CMejXb1u6Nk-594" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=16;" value="">
@@ -13420,7 +13420,7 @@
             <mxPoint x="775.25" y="12080" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-616" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=16;" value="Project Manager" vertex="1">
+        <mxCell id="3DT9HVS30CMejXb1u6Nk-616" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=16;" value="Developer" vertex="1">
           <mxGeometry height="60" width="30" x="963" y="11660" as="geometry" />
         </mxCell>
         <mxCell id="3DT9HVS30CMejXb1u6Nk-617" parent="1" style="shape=umlBoundary;whiteSpace=wrap;html=1;fontSize=16;" value="Form&lt;div&gt;Module&lt;/div&gt;" vertex="1">
@@ -13474,8 +13474,8 @@
             <mxPoint x="1148" y="11809" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-629" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="1. Buka Menu Module &amp;amp; Buka Assign Dev" vertex="1">
-          <mxGeometry height="30" width="160" x="983" y="11772" as="geometry" />
+        <mxCell id="3DT9HVS30CMejXb1u6Nk-629" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="1. Buka Menu Module" vertex="1">
+          <mxGeometry height="30" width="140" x="993" y="11772" as="geometry" />
         </mxCell>
         <mxCell id="3DT9HVS30CMejXb1u6Nk-630" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=-0.2;entryY=0.513;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=16;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
@@ -13483,10 +13483,10 @@
             <mxPoint x="1325" y="11820.003" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-631" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="2. Minta Data Developer" vertex="1">
+        <mxCell id="3DT9HVS30CMejXb1u6Nk-631" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="2. Minta Module Penugasan" vertex="1">
           <mxGeometry height="30" width="150" x="1163" y="11786" as="geometry" />
         </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-632" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="3. Ambil Data Developer" vertex="1">
+        <mxCell id="3DT9HVS30CMejXb1u6Nk-632" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="3. Ambil Module Developer" vertex="1">
           <mxGeometry height="30" width="150" x="1347" y="11816" as="geometry" />
         </mxCell>
         <mxCell id="3DT9HVS30CMejXb1u6Nk-633" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=16;" value="">
@@ -13519,10 +13519,10 @@
             <mxPoint x="983" y="11974.000000000002" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-639" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="6. Menampilkan Data Developer" vertex="1">
-          <mxGeometry height="30" width="150" x="991" y="11940" as="geometry" />
+        <mxCell id="3DT9HVS30CMejXb1u6Nk-639" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="6. Menampilkan Daftar Data Developer" vertex="1">
+          <mxGeometry height="60" width="150" x="991" y="11910" as="geometry" />
         </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-640" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="7. Pilih Developer" vertex="1">
+        <mxCell id="3DT9HVS30CMejXb1u6Nk-640" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="7. Pilih Module" vertex="1">
           <mxGeometry height="30" width="150" x="991" y="12005" as="geometry" />
         </mxCell>
         <mxCell id="3DT9HVS30CMejXb1u6Nk-641" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=16;" target="3DT9HVS30CMejXb1u6Nk-651" value="">
@@ -13534,7 +13534,7 @@
         <mxCell id="3DT9HVS30CMejXb1u6Nk-642" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=6;" value="&lt;h1 class=&quot;PDq2pG_selectionAnchorContainer&quot;&gt;&lt;strong&gt;Sequence Diagram Menampilkan status Module&lt;/strong&gt;&lt;/h1&gt;&lt;h2&gt;&lt;/h2&gt;" vertex="1">
           <mxGeometry height="30" width="290" x="1143" y="11570" as="geometry" />
         </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-643" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="4. Data Developer" vertex="1">
+        <mxCell id="3DT9HVS30CMejXb1u6Nk-643" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="4. Data Module Developer" vertex="1">
           <mxGeometry height="30" width="140" x="1353" y="11872.5" as="geometry" />
         </mxCell>
         <mxCell id="3DT9HVS30CMejXb1u6Nk-644" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=16;" value="">
@@ -13564,10 +13564,10 @@
             <mxPoint x="1343" y="12010" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-649" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="8. Kirim Data Penugasan" vertex="1">
+        <mxCell id="3DT9HVS30CMejXb1u6Nk-649" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="8. Minta Detail Data Module Penugasan" vertex="1">
           <mxGeometry height="51" width="150" x="1163" y="12005" as="geometry" />
         </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-650" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="9. Menyimpan Data Penugasan" vertex="1">
+        <mxCell id="3DT9HVS30CMejXb1u6Nk-650" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="9. Mengambil Detail Data dan Status" vertex="1">
           <mxGeometry height="51" width="150" x="1343" y="12029" as="geometry" />
         </mxCell>
         <mxCell id="3DT9HVS30CMejXb1u6Nk-651" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fontSize=16;" value="" vertex="1">
@@ -13579,23 +13579,14 @@
             <mxPoint x="1568" y="11990" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-653" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="10. Simpan Data Notifikasi" vertex="1">
-          <mxGeometry height="30" width="160" x="1342" y="12110" as="geometry" />
-        </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-654" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=16;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="1336.38" y="12150" as="sourcePoint" />
-            <mxPoint x="1509.63" y="12150" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="3DT9HVS30CMejXb1u6Nk-655" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=16;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="1508" y="12228" as="sourcePoint" />
             <mxPoint x="1334.75" y="12228" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-656" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="11. Berhasil Simpan Data Penugasan &amp;amp; Notifikasi" vertex="1">
-          <mxGeometry height="60" width="172" x="1335" y="12168" as="geometry" />
+        <mxCell id="3DT9HVS30CMejXb1u6Nk-656" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="10. Data Detail &amp;amp; Status" vertex="1">
+          <mxGeometry height="51" width="172" x="1335" y="12168" as="geometry" />
         </mxCell>
         <mxCell id="3DT9HVS30CMejXb1u6Nk-657" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fontSize=16;" value="" vertex="1">
           <mxGeometry height="40" width="10" x="1148" y="12245" as="geometry" />
@@ -13615,7 +13606,7 @@
             <mxPoint x="1151.75" y="12250" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-660" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="12. Hasil Penugasan" vertex="1">
+        <mxCell id="3DT9HVS30CMejXb1u6Nk-660" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="11. Hasil Data Module" vertex="1">
           <mxGeometry height="30" width="150" x="1166" y="12215" as="geometry" />
         </mxCell>
         <mxCell id="3DT9HVS30CMejXb1u6Nk-661" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=16;entryX=1;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" value="">
@@ -13624,7 +13615,7 @@
             <mxPoint x="981.5" y="12280" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-662" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="13. Menampilkan Pesan Sukses" vertex="1">
+        <mxCell id="3DT9HVS30CMejXb1u6Nk-662" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="12. Menampilkan Detail Data &amp;amp; Status" vertex="1">
           <mxGeometry height="30" width="150" x="990" y="12245" as="geometry" />
         </mxCell>
         <mxCell id="3DT9HVS30CMejXb1u6Nk-663" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fontSize=16;" value="" vertex="1">
