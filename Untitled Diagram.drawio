@@ -1,9 +1,18 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="5R8-yZKNFgqTIi_FLQ9W">
-    <mxGraphModel dx="9721" dy="1133" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="10653" dy="1643" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-252" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="600" width="1200" x="-7490" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-255" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;" value="" vertex="1">
+          <mxGeometry height="460" width="1020" x="-7400" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-283" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="460" width="510" x="-6890" y="260" as="geometry" />
+        </mxCell>
         <mxCell id="b9Cck_EvH9qLyenI2IIY-243" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;fillStyle=dashed;strokeWidth=1.5;" value="" vertex="1">
           <mxGeometry height="128" width="453.5" x="-4793.5" y="4802" as="geometry" />
         </mxCell>
@@ -16300,6 +16309,168 @@
         </mxCell>
         <mxCell id="b9Cck_EvH9qLyenI2IIY-248" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;fillStyle=dashed;strokeWidth=1.5;" value="" vertex="1">
           <mxGeometry height="153" width="311" x="-5165" y="4727" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-253" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="LOGO" vertex="1">
+          <mxGeometry height="80" width="80" x="-7350" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-254" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Monitoring Progres&lt;/h1&gt;&lt;p&gt;Sistem Informasi&lt;/p&gt;" vertex="1">
+          <mxGeometry height="80" width="235" x="-7260" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-256" edge="1" parent="1" source="b9Cck_EvH9qLyenI2IIY-255" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="b9Cck_EvH9qLyenI2IIY-255" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-6930" y="450" as="sourcePoint" />
+            <mxPoint x="-6880" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-257" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Sign In&lt;/h1&gt;&lt;p&gt;Masukan Email dan Password Anda&lt;/p&gt;" vertex="1">
+          <mxGeometry height="80" width="235" x="-6850" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-258" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=30;" value="Kelola progres project dengan lebih terstruktur" vertex="1">
+          <mxGeometry height="110" width="310" x="-7350" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-267" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-7350" y="520" as="sourcePoint" />
+            <mxPoint x="-6950" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-268" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-7350" y="538" as="sourcePoint" />
+            <mxPoint x="-6990" y="538" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-269" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-7350" y="554" as="sourcePoint" />
+            <mxPoint x="-7030" y="554" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-270" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="-7350" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-271" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;p&gt;Monitoring Progres Project&lt;/p&gt;&lt;p&gt;Manajement Sprint dan Module&lt;/p&gt;&lt;p&gt;Quality Control Review&lt;/p&gt;&lt;p&gt;Laporan Progress Project&lt;/p&gt;" vertex="1">
+          <mxGeometry height="140" width="200" x="-7330" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-272" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="-7350" y="597" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-273" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="-7350" y="623" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-274" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="-7350" y="649" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-275" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=13;" value="Email" vertex="1">
+          <mxGeometry height="30" width="60" x="-6850" y="413" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-276" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=13;" value="Password" vertex="1">
+          <mxGeometry height="30" width="60" x="-6850" y="498" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-277" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-6810" y="690" as="sourcePoint" />
+            <mxPoint x="-6450" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-278" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-6795" y="706" as="sourcePoint" />
+            <mxPoint x="-6475" y="706" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-279" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="43" width="400" x="-6850" y="443" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-281" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;labelBackgroundColor=none;fontStyle=1;fontSize=16;fillColor=light-dark(#93979a, #7d8c9b);strokeColor=#314354;fontColor=#ffffff;" value="Sign In" vertex="1">
+          <mxGeometry height="43" width="400" x="-6850" y="597" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-282" parent="1" style="strokeWidth=1;html=1;shadow=0;dashed=0;shape=mxgraph.ios.iTextInput;strokeColor=#444444;align=left;buttonText=;fontSize=16;whiteSpace=wrap;verticalAlign=middle;" value="********" vertex="1">
+          <mxGeometry height="43" width="400" x="-6850" y="528" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-284" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="600" width="1200" x="-7500" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-286" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="460" width="510" x="-6900" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-287" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="LOGO" vertex="1">
+          <mxGeometry height="80" width="80" x="-7360" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-288" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Monitoring Progres&lt;/h1&gt;&lt;p&gt;Sistem Informasi&lt;/p&gt;" vertex="1">
+          <mxGeometry height="80" width="235" x="-7270" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-289" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-6900" y="1380" as="sourcePoint" />
+            <mxPoint x="-6900" y="920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-290" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Sign In&lt;/h1&gt;&lt;p&gt;Masukan Email dan Password Anda&lt;/p&gt;" vertex="1">
+          <mxGeometry height="80" width="235" x="-6860" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-291" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=30;" value="Kelola progres project dengan lebih terstruktur" vertex="1">
+          <mxGeometry height="110" width="310" x="-7360" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-292" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-7360" y="1180" as="sourcePoint" />
+            <mxPoint x="-6960" y="1180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-293" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-7360" y="1198" as="sourcePoint" />
+            <mxPoint x="-7000" y="1198" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-294" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-7360" y="1214" as="sourcePoint" />
+            <mxPoint x="-7040" y="1214" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-295" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="-7360" y="1231" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-296" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;p&gt;Monitoring Progres Project&lt;/p&gt;&lt;p&gt;Manajement Sprint dan Module&lt;/p&gt;&lt;p&gt;Quality Control Review&lt;/p&gt;&lt;p&gt;Laporan Progress Project&lt;/p&gt;" vertex="1">
+          <mxGeometry height="140" width="200" x="-7340" y="1210" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-297" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="-7360" y="1257" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-298" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="-7360" y="1283" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-299" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="-7360" y="1309" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-300" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=13;" value="Email" vertex="1">
+          <mxGeometry height="30" width="60" x="-6860" y="1073" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-301" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=13;" value="Password" vertex="1">
+          <mxGeometry height="30" width="60" x="-6860" y="1158" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-302" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-6820" y="1350" as="sourcePoint" />
+            <mxPoint x="-6460" y="1350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-303" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-6805" y="1366" as="sourcePoint" />
+            <mxPoint x="-6485" y="1366" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-304" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="43" width="400" x="-6860" y="1103" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-305" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;labelBackgroundColor=none;fontStyle=1;fontSize=16;fillColor=light-dark(#93979a, #7d8c9b);strokeColor=#314354;fontColor=#ffffff;" value="Sign In" vertex="1">
+          <mxGeometry height="43" width="400" x="-6860" y="1257" as="geometry" />
+        </mxCell>
+        <mxCell id="b9Cck_EvH9qLyenI2IIY-306" parent="1" style="strokeWidth=1;html=1;shadow=0;dashed=0;shape=mxgraph.ios.iTextInput;strokeColor=#444444;align=left;buttonText=;fontSize=16;whiteSpace=wrap;verticalAlign=middle;" value="********" vertex="1">
+          <mxGeometry height="43" width="400" x="-6860" y="1188" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
