@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="5R8-yZKNFgqTIi_FLQ9W">
-    <mxGraphModel dx="10152" dy="1369" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="9721" dy="1133" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -13863,15 +13863,15 @@
         </mxCell>
         <mxCell id="3DT9HVS30CMejXb1u6Nk-718" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=16;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="1925" y="12014.000000000002" as="sourcePoint" />
-            <mxPoint x="1760" y="12014.000000000002" as="targetPoint" />
+            <mxPoint x="1925" y="12007.000000000002" as="sourcePoint" />
+            <mxPoint x="1760" y="12007.000000000002" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="3DT9HVS30CMejXb1u6Nk-719" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="6. Tampilan Daftar module Penugasan" vertex="1">
-          <mxGeometry height="30" width="150" x="1768" y="11980" as="geometry" />
+          <mxGeometry height="30" width="150" x="1768" y="11970" as="geometry" />
         </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-720" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="7. Pilih &amp;amp; Update Status Module" vertex="1">
-          <mxGeometry height="30" width="150" x="1768" y="12045" as="geometry" />
+        <mxCell id="3DT9HVS30CMejXb1u6Nk-720" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="7. Pilih &amp;amp; Update Status beserta work evidence Module" vertex="1">
+          <mxGeometry height="30" width="150" x="1764" y="12036.5" as="geometry" />
         </mxCell>
         <mxCell id="3DT9HVS30CMejXb1u6Nk-721" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=16;" target="3DT9HVS30CMejXb1u6Nk-754" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
@@ -13924,11 +13924,11 @@
             <mxPoint x="2120" y="12050" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-731" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="8. Kirim Status terbaru" vertex="1">
-          <mxGeometry height="40" width="150" x="1940" y="12056" as="geometry" />
+        <mxCell id="3DT9HVS30CMejXb1u6Nk-731" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="8. Kirim Status &amp;amp; work evidence terbaru" vertex="1">
+          <mxGeometry height="40" width="160" x="1940" y="12056" as="geometry" />
         </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-732" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="9. Validasi Status" vertex="1">
-          <mxGeometry height="30" width="150" x="2120" y="12075" as="geometry" />
+        <mxCell id="3DT9HVS30CMejXb1u6Nk-732" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="9. Validasi Status &amp;amp; work evidence" vertex="1">
+          <mxGeometry height="40" width="150" x="2120" y="12065" as="geometry" />
         </mxCell>
         <mxCell id="3DT9HVS30CMejXb1u6Nk-733" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=16;edgeStyle=orthogonalEdgeStyle;" target="3DT9HVS30CMejXb1u6Nk-729" value="">
           <mxGeometry height="50" relative="1" width="50" x="-0.4031" as="geometry">
@@ -13952,8 +13952,8 @@
             <mxPoint x="2345" y="12030" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3DT9HVS30CMejXb1u6Nk-737" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="10. Simpan Status Module" vertex="1">
-          <mxGeometry height="30" width="150" x="2130" y="12170" as="geometry" />
+        <mxCell id="3DT9HVS30CMejXb1u6Nk-737" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="10. Simpan Status &amp;amp; work evidence Module" vertex="1">
+          <mxGeometry height="30" width="172" x="2113" y="12170" as="geometry" />
         </mxCell>
         <mxCell id="3DT9HVS30CMejXb1u6Nk-738" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=16;" target="3DT9HVS30CMejXb1u6Nk-735" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
